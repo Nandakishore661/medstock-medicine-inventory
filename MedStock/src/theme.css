@@ -1,0 +1,280 @@
+
+/* =====================================
+   MEDSTOCK GLOBAL THEME
+===================================== */
+
+:root {
+  color-scheme: light;
+
+  --app-bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-secondary: #f8fafc;
+  --text-primary: #1e293b;
+  --text-secondary: #64748b;
+  --border: #e5eaf1;
+  --input-bg: #ffffff;
+  --hover-bg: #f1f5f9;
+  --table-header: #f8fafc;
+  --shadow: 0 4px 18px rgba(15, 23, 42, 0.05);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --app-bg: #0f172a;
+  --surface: #1e293b;
+  --surface-secondary: #273449;
+  --text-primary: #f1f5f9;
+  --text-secondary: #a5b4c7;
+  --border: #334155;
+  --input-bg: #172235;
+  --hover-bg: #334155;
+  --table-header: #273449;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* Main application */
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.app-layout,
+.main-area,
+.page-content {
+  background: var(--app-bg);
+  color: var(--text-primary);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Sidebar */
+
+.sidebar,
+.sidebar-wrapper {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.sidebar a,
+.sidebar button,
+.sidebar span,
+.sidebar p {
+  color: inherit;
+}
+
+.sidebar .nav-item:hover,
+.sidebar .nav-item.active {
+  background: var(--hover-bg);
+}
+
+/* Navbar */
+
+.navbar {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.navbar button {
+  color: inherit;
+}
+
+.navbar-search {
+  background: var(--input-bg);
+  border-color: var(--border);
+}
+
+.navbar-search input {
+  color: var(--text-primary);
+}
+
+/* Page headings */
+
+.page-heading h1,
+.page-heading h2,
+.page-heading h3,
+.page-content h1,
+.page-content h2,
+.page-content h3 {
+  color: var(--text-primary);
+}
+
+.page-heading p,
+.page-content p {
+  color: var(--text-secondary);
+}
+
+/* Cards and panels */
+
+.medicine-summary-card,
+.medicine-table-card,
+.stat-card,
+.dashboard-card,
+.chart-card,
+.supplier-card,
+.stock-card,
+.expiry-card,
+.transaction-card,
+.report-card,
+.settings-card,
+.settings-section,
+.settings-info-card,
+.card,
+.table-card {
+  background: var(--surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+/* Tables */
+
+table {
+  color: var(--text-primary);
+}
+
+table thead,
+.medicine-table thead {
+  background: var(--table-header);
+}
+
+table th {
+  color: var(--text-secondary);
+  border-color: var(--border);
+}
+
+table td {
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+table tr:hover {
+  background: var(--hover-bg);
+}
+
+/* Forms and inputs */
+
+input,
+select,
+textarea {
+  background-color: var(--input-bg);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #2498e8;
+  outline-color: #2498e8;
+}
+
+/* Modals and dropdowns */
+
+.medicine-modal,
+.modal-content,
+.settings-modal,
+.navbar-dropdown {
+  background: var(--surface);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.modal-heading,
+.dropdown-heading,
+.profile-dropdown-divider {
+  border-color: var(--border);
+}
+
+.notification-item {
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+.notification-item:hover {
+  background: var(--hover-bg);
+}
+
+/* Buttons that use neutral backgrounds */
+
+.cancel-btn,
+.secondary-btn,
+.filter-button {
+  background: var(--surface-secondary);
+  color: var(--text-primary);
+  border-color: var(--border);
+}
+
+/* Dashboard chart containers */
+
+.recharts-cartesian-axis-tick-value,
+.recharts-legend-item-text {
+  fill: var(--text-secondary);
+}
+
+/* Settings page */
+
+.settings-page,
+.settings-page label,
+.settings-page h1,
+.settings-page h2,
+.settings-page h3 {
+  color: var(--text-primary);
+}
+
+.settings-page p,
+.settings-page small {
+  color: var(--text-secondary);
+}
+
+/* Scrollbar */
+
+:root[data-theme="dark"] ::-webkit-scrollbar-track {
+  background: #172235;
+}
+
+:root[data-theme="dark"] ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
+
+/* Smooth theme transition */
+
+body,
+.navbar,
+.sidebar,
+.main-area,
+.page-content,
+.medicine-summary-card,
+.medicine-table-card,
+.dashboard-card,
+.chart-card,
+.settings-card,
+.navbar-dropdown {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .main-area,
+  .page-content {
+    min-width: 0;
+  }
+}
