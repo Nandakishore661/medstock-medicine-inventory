@@ -1,5 +1,7 @@
 # MedStock – Medicine Inventory Management System
 
+🌐 **Live Website:** [https://medstock-eta.vercel.app/](https://medstock-eta.vercel.app/)
+
 MedStock is a React-based web application designed to simplify medicine inventory management. It helps users manage medicine records, monitor stock quantities, track expiry dates, manage suppliers, and maintain stock transactions.
 
 ## Features
@@ -52,43 +54,17 @@ Start the development server:
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
-
 ## Production Build
 
 ```bash
 npm run build
 ```
 
-The production files will be generated inside the `dist` directory.
-
 ## Data Storage
 
 MedStock uses browser LocalStorage to store medicine records, suppliers, transactions, and settings.
 
-This is a frontend-only project. It does not currently use a backend server or cloud database. Data is stored locally in the browser.
-
-## Project Structure
-
-```text
-MedStock/
-├── public/
-├── src/
-│   ├── assets/
-│   ├── components/
-│   ├── context/
-│   ├── data/
-│   ├── pages/
-│   ├── utils/
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   ├── main.jsx
-│   └── theme.css
-├── index.html
-├── package.json
-└── README.md
-```
+This is a frontend-only project. It does not currently use a backend server or cloud database.
 
 ## Future Improvements
 
